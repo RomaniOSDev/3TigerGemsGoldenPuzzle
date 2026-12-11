@@ -5,8 +5,8 @@ workflows:
         groups:
           - app_store_credentials
         vars:
-          XCODE_WORKSPACE: "3TigerGemsGoldenPuzzle.xcodeproj.xcworkspace"
-          XCODE_SCHEME: "3TigerGemsGoldenPuzzle.xcodeproj"
+          XCODE_WORKSPACE: "3TigerGemsGoldenPuzzle.xcworkspace"
+          XCODE_SCHEME: "3TigerGemsGoldenPuzzle"
           BUNDLE_ID: "tiger.gems.golden"
           APP_STORE_APP_ID: 6845737767
         xcode: latest
